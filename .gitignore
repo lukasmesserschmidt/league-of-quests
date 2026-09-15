@@ -4,5 +4,3 @@
 .venv/
 __pycache__/
 notes.md
-overlay_specification.md
-overlay_implementation_guide.md

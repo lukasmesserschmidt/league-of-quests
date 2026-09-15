@@ -1,9 +1,9 @@
 from abc import abstractmethod
 
-from ...game_entity import GameEntity
-from ...restrictions import Restriction
-from ....game import GameContext
-from ....data import Config, QuestState
+from .game_entity import GameEntity
+from .restriction import Restriction
+from ..game import GameContext
+from ..data import Config, QuestState
 
 
 class Quest(GameEntity):

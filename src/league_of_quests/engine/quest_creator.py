@@ -2,8 +2,8 @@ import random
 
 from ..data import ConfigFetcher, Difficulty, Difficulties
 from ..game import GameDisruptor, GameContext
-from ..content.quests import Quest, ALL_QUEST_CLASSES
-from ..content.restrictions import Restriction, ALL_RESTRICTION_CLASSES
+from ..content import Quest, ALL_QUEST_CLASSES
+from ..content import Restriction, ALL_RESTRICTION_CLASSES
 
 
 class QuestCreator:

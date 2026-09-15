@@ -1,8 +1,8 @@
 import random
 
-from .base import HoldingQuest
-from ...data import Difficulty
-from ...game import GameContext
+from .. import HoldingQuest
+from ....data import Difficulty
+from ....game import GameContext
 
 
 class GetStatQuest(HoldingQuest):

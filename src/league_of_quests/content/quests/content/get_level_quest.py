@@ -1,6 +1,6 @@
-from .base import Quest
-from ...data import Difficulty
-from ...game import GameContext
+from ... import Quest
+from ....data import Difficulty
+from ....game import GameContext
 
 
 class GetLevelQuest(Quest):

@@ -1,8 +1,8 @@
 import random
 
-from .base import Restriction
-from ...data import Difficulty, HotkeyType
-from ...game import GameContext
+from ... import Restriction
+from ....data import Difficulty, HotkeyType
+from ....game import GameContext
 
 
 class DisableBaseAbilityRestriction(Restriction):

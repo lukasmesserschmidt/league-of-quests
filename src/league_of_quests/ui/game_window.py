@@ -1,3 +1,5 @@
+from pathlib import Path
+
 from PySide6.QtCore import Qt, QFile, QIODevice, QTimer
 from PySide6.QtUiTools import QUiLoader
 
@@ -10,7 +12,7 @@ class GameWindow:
         super().__init__()
 
         file = QFile(
-            "C:\\dev\\league-of-quests\\src\\league_of_quests\\ui\\ui_files\\game_window.ui"
+            str(Path(__file__).parent / "ui_files" / "game_window.ui")
         )
         file.open(QIODevice.ReadOnly)
         loader = QUiLoader()

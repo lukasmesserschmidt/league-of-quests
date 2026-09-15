@@ -9,7 +9,7 @@ from ..data import (
     QuestState,
 )
 from ..game import GameDisruptor, GameContext
-from ..content.quests.base import Quest
+from ..content import Quest
 
 
 class QuestManager(QObject):
