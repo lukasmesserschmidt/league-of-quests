@@ -1,6 +1,6 @@
 import random
 
-from ... import Restriction
+from .. import Restriction
 from ....data import Difficulty, HotkeyType
 from ....game import GameContext
 

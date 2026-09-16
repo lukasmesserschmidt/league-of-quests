@@ -1,6 +1,6 @@
 import random
 
-from .. import HoldingQuest
+from ..types import HoldingQuest
 from ....data import Difficulty
 from ....game import GameContext
 

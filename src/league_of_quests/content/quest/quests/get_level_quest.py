@@ -1,4 +1,4 @@
-from ... import Quest
+from .. import Quest
 from ....data import Difficulty
 from ....game import GameContext
 

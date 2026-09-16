@@ -1,7 +1,7 @@
 from abc import abstractmethod
 
-from .game_entity import GameEntity
-from ..game import GameDisruptor, GameContext
+from ..game_entity import GameEntity
+from ...game import GameDisruptor, GameContext
 
 
 class Restriction(GameEntity):

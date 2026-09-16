@@ -1,7 +1,7 @@
 from .. import Quest
-from .. import Restriction
-from ...data import Config, QuestState
-from ...game import GameContext
+from ...restriction import Restriction
+from ....data import Config, QuestState
+from ....game import GameContext
 
 
 class HoldingQuest(Quest):
