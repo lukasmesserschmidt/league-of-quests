@@ -17,7 +17,7 @@ class User(metaclass=SingletonMeta):
         """Return DPI scaling factor (e.g. 1.0 = 100%, 1.5 = 150%, 2.0 = 200%)."""
         try:
             # SetProcessDpiAwareness must be called before querying DPI
-            ctypes.windll.shcore.SetProcessDpiAwareness(2)  # PROCESS_PER_MONITOR_DPI_AWARE
+            ctypes.windll.shcore.SetProcessDpiAwareness(2)
         except (AttributeError, OSError):
             pass
 
